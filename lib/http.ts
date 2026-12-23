@@ -33,7 +33,8 @@ export async function handle(
     }
 
     console.error("Unexpected API error");
-
+    console.log(error);
+    console.error(error);
     return json(
       { error: "Internal Server Error" },
       500

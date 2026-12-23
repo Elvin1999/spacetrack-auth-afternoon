@@ -16,10 +16,10 @@ export function getDatabase() {
     recursive: true,
   });
 
-  database = new DatabaseSync(path.join(directory, "auth.db"));
+  database = new DatabaseSync(path.join(directory, "auth2.db"));
 
   database.exec(`
-        PRAGMA foreign_keys = ON
+        PRAGMA foreign_keys = ON;
 
         CREATE TABLE IF NOT EXISTS users (
             id TEXT PRIMARY KEY,
